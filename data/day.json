@@ -11,7 +11,7 @@
     "deck": "A snap general election called by the Socialist prime minister, Pedro Sanchez, could put the far-right Vox in government for the first time since democracy returned after Franco's death in 1975.",
     "facts": [
       "Sanchez called the vote in October after the PP, Vox and Junts voted down his housing package",
-      "It followed the eviction of an 87-year-old Madrid tenant facing a 230% rent rise"
+      "Housing anger boiled over after an 87-year-old faced a 230% rent rise"
     ],
     "graphicLabel": "350 seats: the Congress Spain elects today",
     "chips": [
@@ -31,7 +31,7 @@
       "deck": "A tanker burned in the Strait of Hormuz as the US-Israeli war on Iran and the fighting in Yemen went on. Aid agencies warn millions are starving in Yemen's north.",
       "stamp": "ABLAZE",
       "facts": [
-        "Tens of thousands of tonnes of oil a day move through the strait",
+        "About a fifth of the world's oil trade passes through the strait",
         "Iran warned Iraq against becoming Washington's 'instrument'"
       ]
     },
@@ -65,8 +65,8 @@
     {
       "icon": "health",
       "country": "CUBA",
-      "headline": "WHO chief urges US to lift sanctions",
-      "text": "Tedros said life expectancy has fallen to 74.4 years; he promised $2m in vaccines and equipment"
+      "headline": "WHO urges US to lift Cuba sanctions",
+      "text": "Tedros said life expectancy is down to 74.4 years and promised $2m in vaccines."
     },
     {
       "icon": "gavel",
@@ -102,6 +102,7 @@
     }
   ],
   "sport": {
+    "venue": "SECOND TEST",
     "headline": "India bowled out for 246 in reply to New Zealand's 356"
   },
   "regions": [

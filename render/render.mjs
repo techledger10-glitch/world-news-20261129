@@ -45,7 +45,7 @@ let html = readFileSync(join(here, 'page.html'), 'utf8')
     </article>`).join('\n'))
   .replace(/\{\{NUMBERS\}\}/g, day.numbers.map(n => `
       <div class="num"><div class="num-figure">${n.figure}</div><div class="num-label">${n.label}</div></div>`).join('\n'))
-  .replace(/\{\{SPORT\}\}/g, `<strong>SPORT &mdash; CHRISTCHURCH:</strong> ${day.sport.headline}`)
+  .replace(/\{\{SPORT\}\}/g, `<strong>SPORT &mdash; ${'SECOND TEST'}:</strong> ${day.sport.headline}`)
   .replace(/\{\{DATE_CHECK\}\}/g, day.dateCheck)
   .replace(/\{\{SOURCES\}\}/g, `Sources: ${day.sources} &nbsp;&middot;&nbsp; ${day.tally}`);
 
