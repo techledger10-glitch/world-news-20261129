@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="wordmark">THE WORLD TODAY</div>
+    <div class="dateband"><span class="date">{{DATE}}</span></div>
+    <div class="strap">{{STRAPLINE}}</div>
+  </header>
+
+  <section class="lead">
+    <div class="lead-text">
+      <div class="kicker">{{LEAD_REGION}} &middot; {{LEAD_FIELD}} &mdash; <span class="country">{{LEAD_COUNTRY}}</span> <span class="status">{{LEAD_STATUS}}</span></div>
+      <h1>{{LEAD_HEADLINE}}</h1>
+      <p class="deck">{{LEAD_DECK}}</p>
+      <ul class="facts">{{LEAD_FACTS}}</ul>
+    </div>
+    <div class="lead-graphic">
+      <span class="stamp stamp-lead">{{LEAD_STAMP}}</span>
+      <svg id="hemicycle" viewBox="0 0 380 200" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-label="Parliament seats"></svg>
+      <div class="glabel">{{LEAD_GRAPHIC_LABEL}}</div>
+      <div class="chips">{{LEAD_CHIPS}}</div>
+    </div>
+  </section>
+
+  <section class="seconds">{{SECONDS}}</section>
+
+  <section class="briefs">{{BRIEFS}}</section>
+
+  <section class="numbers">
+    <div class="numbers-title">THE DAY IN NUMBERS</div>
+    <div class="numbers-row">{{NUMBERS}}</div>
+  </section>
+
+  <div class="sport">{{SPORT}}</div>
+
+  <section class="worldstrip">
+    <div class="strip-line1">WHERE IT HAPPENED:<span id="regions"></span></div>
+    <div class="strip-line2">{{DATE_CHECK}}</div>
+  </section>
+
+  <footer class="footer">
+    <div class="sources">{{SOURCES}}</div>
+  </footer>
+
+</div>
+<script src="graphics.js"></script>
+</body>
+</html>

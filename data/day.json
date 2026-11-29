@@ -1,0 +1,136 @@
+{
+  "date": "Sunday 29 November 2026",
+  "dateShort": "29.11.2026",
+  "strapline": "Spain votes on the far right - tanker ablaze in Hormuz - Taiwan's DPP wins 10 of 22 - quake rattles Los Angeles",
+  "lead": {
+    "region": "Europe",
+    "field": "Politics",
+    "country": "Spain",
+    "status": "OFFICIAL",
+    "headline": "Spain votes on Vox's first taste of power since Franco",
+    "deck": "A snap general election called by the Socialist prime minister, Pedro Sanchez, could put the far-right Vox in government for the first time since democracy returned after Franco's death in 1975.",
+    "facts": [
+      "Sanchez called the vote in October after the PP, Vox and Junts voted down his housing package",
+      "It followed the eviction of an 87-year-old Madrid tenant facing a 230% rent rise"
+    ],
+    "graphicLabel": "350 seats: the Congress Spain elects today",
+    "chips": [
+      "PSOE",
+      "PP",
+      "VOX"
+    ],
+    "stamp": "POLLS OPEN"
+  },
+  "seconds": [
+    {
+      "region": "Middle East",
+      "field": "Conflict",
+      "country": "Iran / Yemen",
+      "status": "REPORTED",
+      "headline": "Tanker ablaze in Hormuz as the Iran war widens",
+      "deck": "A tanker burned in the Strait of Hormuz as the US-Israeli war on Iran and the fighting in Yemen went on. Aid agencies warn millions are starving in Yemen's north.",
+      "stamp": "ABLAZE",
+      "facts": [
+        "Tens of thousands of tonnes of oil a day move through the strait",
+        "Iran warned Iraq against becoming Washington's 'instrument'"
+      ]
+    },
+    {
+      "region": "Asia",
+      "field": "Politics",
+      "country": "Taiwan",
+      "status": "OFFICIAL",
+      "headline": "Taiwan's DPP wins 10 of 22 seats, its best in a decade",
+      "deck": "The ruling DPP nearly doubled its haul of county and city seats. The KMT held Taipei but lost Taichung, Hsinchu and Yilan; Beijing said 'reunification cannot be stopped'.",
+      "stamp": "10 OF 22",
+      "facts": [
+        "DPP 10 seats, up from 5; KMT 11, down from 14",
+        "China's Taiwan Affairs Office 'noted' the result on Sunday"
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "icon": "quake",
+      "country": "UNITED STATES",
+      "headline": "Magnitude-5 quake rattles Los Angeles",
+      "text": "More than 40 aftershocks followed; a Delta jet was told to abort its landing at LAX."
+    },
+    {
+      "icon": "ballot",
+      "country": "AUSTRALIA",
+      "headline": "Victoria turns conservative",
+      "text": "The Coalition won a majority, One Nation took over 20% of first preferences, and Labor suffered a historic defeat."
+    },
+    {
+      "icon": "health",
+      "country": "CUBA",
+      "headline": "WHO chief urges US to lift sanctions",
+      "text": "Tedros said life expectancy has fallen to 74.4 years; he promised $2m in vaccines and equipment"
+    },
+    {
+      "icon": "gavel",
+      "country": "BRAZIL",
+      "headline": "Ex-Banco Master chief arrested",
+      "text": "Police detained Augusto Lima over the fraud inquiry at the liquidated bank."
+    }
+  ],
+  "numbers": [
+    {
+      "figure": "350",
+      "label": "seats in Congress"
+    },
+    {
+      "figure": "10",
+      "label": "DPP seats won"
+    },
+    {
+      "figure": "22",
+      "label": "races in Taiwan"
+    },
+    {
+      "figure": "40+",
+      "label": "LA aftershocks"
+    },
+    {
+      "figure": "74.4",
+      "label": "Cuba life span"
+    },
+    {
+      "figure": "246",
+      "label": "India's innings"
+    }
+  ],
+  "sport": {
+    "headline": "India bowled out for 246 in reply to New Zealand's 356"
+  },
+  "regions": [
+    [
+      "EUROPE",
+      1
+    ],
+    [
+      "MIDDLE EAST",
+      1
+    ],
+    [
+      "ASIA",
+      1
+    ],
+    [
+      "AMERICAS",
+      2
+    ],
+    [
+      "OCEANIA",
+      1
+    ],
+    [
+      "CARIBBEAN",
+      1
+    ]
+  ],
+  "dateCheck": "DATE CHECK: every report is of Sunday 29 November 2026 in UTC, or was first reported that day.",
+  "sources": "Guardian, ABC News (Australia), Al Jazeera, CNA, The Straits Times, South China Morning Post",
+  "tally": "8 reports, 6 regions, 6 fields"
+}
